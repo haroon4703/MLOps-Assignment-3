@@ -12,6 +12,8 @@ USER airflow
 ENV AIRFLOW_HOME=/opt/airflow
 WORKDIR ${AIRFLOW_HOME}
 
+RUN git config --global --add safe.directory ${AIRFLOW_HOME}
+
 COPY requirements.txt /requirements.txt
 RUN pip install --no-cache-dir -r /requirements.txt
 
