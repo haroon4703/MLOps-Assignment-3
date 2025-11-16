@@ -1,0 +1,6 @@
+apache-airflow
+pandas
+requests
+psycopg2-binary
+dvc
+python-dotenv

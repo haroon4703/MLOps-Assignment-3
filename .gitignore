@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Airflow + local state
+logs/
+.airflow/
+airflow.cfg
+webserver_config.py
+airflow-webserver.pid
+
+# Environment files
+.env
+.env.*
+
+# Data artifacts handled by DVC
+data/apod_data.csv
+data/*.csv
+git-remote/
+
+# DVC cache noise
+.dvc/tmp/
+.dvc/cache/
+
+# OS
+*.DS_Store
+Thumbs.db
